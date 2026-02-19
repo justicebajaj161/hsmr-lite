@@ -16,6 +16,16 @@ export default function EmployeeTable({ employees, onDelete }) {
     }
   };
 
+  const AVATAR_GRADIENTS = [
+    'linear-gradient(135deg, #10b981, #34d399)',
+    'linear-gradient(135deg, #7c3aed, #a855f7)',
+    'linear-gradient(135deg, #f59e0b, #fbbf24)',
+    'linear-gradient(135deg, #ef4444, #f87171)',
+    'linear-gradient(135deg, #3b82f6, #60a5fa)',
+    'linear-gradient(135deg, #ec4899, #f472b6)',
+    'linear-gradient(135deg, #14b8a6, #2dd4bf)',
+  ];
+
   const getInitials = (name) =>
     name
       .split(' ')
@@ -23,6 +33,11 @@ export default function EmployeeTable({ employees, onDelete }) {
       .map((n) => n[0])
       .join('')
       .toUpperCase();
+
+  const getAvatarGradient = (name) => {
+    const code = name.charCodeAt(0) || 0;
+    return AVATAR_GRADIENTS[code % AVATAR_GRADIENTS.length];
+  };
 
   return (
     <div className={styles.tableWrapper}>
@@ -42,7 +57,7 @@ export default function EmployeeTable({ employees, onDelete }) {
             <tr key={emp.id}>
               <td>
                 <div className={styles.employeeCell}>
-                  <div className={styles.avatar}>{getInitials(emp.full_name)}</div>
+                  <div className={styles.avatar} style={{ background: getAvatarGradient(emp.full_name) }}>{getInitials(emp.full_name)}</div>
                   <span className={styles.name}>{emp.full_name}</span>
                 </div>
               </td>

@@ -8,25 +8,39 @@
   justify-content: space-between;
   margin-bottom: 28px;
   gap: 16px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: 2px;
 }
 
 .pageTitle {
-  font-size: 24px;
-  font-weight: 700;
+  font-size: 26px;
+  font-weight: 800;
   color: var(--color-text-primary);
-  letter-spacing: -0.5px;
-  margin-bottom: 4px;
+  letter-spacing: -0.6px;
+  line-height: 1.2;
 }
 
 .pageSubtitle {
   font-size: 13px;
   color: var(--color-text-muted);
+  margin-top: 4px;
+  font-weight: 500;
 }
 
 .headerActions {
   display: flex;
   align-items: center;
   gap: 10px;
+  flex-shrink: 0;
 }
 
 .filterGroup {
@@ -37,6 +51,11 @@
   border: 1px solid var(--color-border);
   border-radius: var(--radius-sm);
   overflow: hidden;
+  transition: border-color var(--transition);
+}
+
+.filterGroup:focus-within {
+  border-color: var(--color-primary);
 }
 
 .dateInput {
@@ -47,6 +66,7 @@
   padding: 8px 12px;
   outline: none;
   font-family: inherit;
+  font-weight: 500;
 }
 
 .dateInput::-webkit-calendar-picker-indicator {
@@ -61,9 +81,11 @@
   padding: 0 10px;
   background: transparent;
   border: none;
+  border-left: 1px solid var(--color-border);
   color: var(--color-text-muted);
   cursor: pointer;
   transition: color var(--transition);
+  height: 100%;
 }
 
 .clearFilter:hover {
@@ -72,7 +94,7 @@
 
 .errorBanner {
   background-color: var(--color-danger-subtle);
-  border: 1px solid rgba(242, 92, 84, 0.25);
+  border: 1px solid rgba(248, 113, 113, 0.25);
   border-radius: var(--radius-sm);
   color: var(--color-danger);
   font-size: 13px;
@@ -94,4 +116,5 @@
   font-family: inherit;
   cursor: pointer;
   white-space: nowrap;
+  font-weight: 600;
 }

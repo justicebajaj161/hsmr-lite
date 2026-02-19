@@ -77,7 +77,14 @@ export default function Sidebar() {
       </nav>
 
       <div className={styles.footer}>
-        <div className={styles.footerBadge}>v1.0.0</div>
+        <div className={styles.adminChip}>
+          <div className={styles.adminAvatar}>AD</div>
+          <div className={styles.adminInfo}>
+            <div className={styles.adminName}>Administrator</div>
+            <div className={styles.adminRole}>Full Access</div>
+          </div>
+          <div className={styles.versionDot} title="v1.0.0" />
+        </div>
       </div>
     </aside>
   );

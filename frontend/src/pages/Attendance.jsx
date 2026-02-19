@@ -53,6 +53,7 @@ export default function Attendance() {
     <div className={styles.page}>
       <div className={styles.pageHeader}>
         <div>
+          <span className={styles.eyebrow}>Records</span>
           <h1 className={styles.pageTitle}>Attendance</h1>
           <p className={styles.pageSubtitle}>
             {loading

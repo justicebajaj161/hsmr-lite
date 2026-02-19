@@ -44,6 +44,7 @@ export default function Employees() {
     <div className={styles.page}>
       <div className={styles.pageHeader}>
         <div>
+          <span className={styles.eyebrow}>People</span>
           <h1 className={styles.pageTitle}>Employees</h1>
           <p className={styles.pageSubtitle}>
             {loading ? 'Loading...' : `${employees.length} total employee${employees.length !== 1 ? 's' : ''}`}

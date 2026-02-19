@@ -9,6 +9,9 @@
   overflow-y: auto;
   padding: 32px 36px;
   background-color: var(--color-bg);
+  /* Subtle dot-grid texture */
+  background-image: radial-gradient(circle, rgba(45, 53, 80, 0.4) 1px, transparent 1px);
+  background-size: 28px 28px;
 }
 
 @media (max-width: 768px) {
