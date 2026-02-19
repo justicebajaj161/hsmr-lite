@@ -114,7 +114,7 @@ export default function Attendance() {
         </div>
       </div>
 
-      {loading && <Spinner />}
+      {loading && <Spinner coldStart />}
 
       {!loading && error && (
         <div className={styles.errorBanner}>

@@ -59,7 +59,7 @@ export default function Employees() {
         </Button>
       </div>
 
-      {loading && <Spinner />}
+      {loading && <Spinner coldStart />}
 
       {!loading && error && (
         <div className={styles.errorBanner}>

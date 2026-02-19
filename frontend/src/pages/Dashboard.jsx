@@ -69,7 +69,7 @@ export default function Dashboard() {
         </button>
       </div>
 
-      {loading && <Spinner />}
+      {loading && <Spinner coldStart />}
 
       {!loading && error && (
         <div className={styles.errorBanner}>
